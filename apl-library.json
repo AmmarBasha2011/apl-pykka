@@ -2,7 +2,7 @@
   "name": "pykka",
   "package": "pykka",
   "version": "1.0.0",
-  "title": "مكتبة pykka — مكتبة pykka للغة APL للغة APL",
+  "title": "مكتبة pykka للغة APL",
   "description": "مكتبة pykka للغة APL. كلمات عربية للغة APL تلف حزمة pykka.",
   "entry": "pykka_funcs.py",
   "license": "PSF-2.0",
