@@ -1,0 +1,20 @@
+{
+  "name": "pykka",
+  "package": "pykka",
+  "version": "1.0.0",
+  "title": "مكتبة pykka — مكتبة pykka للغة APL للغة APL",
+  "description": "مكتبة pykka للغة APL. كلمات عربية للغة APL تلف حزمة pykka.",
+  "entry": "pykka_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pykka"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pykka"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pykka"
+}
